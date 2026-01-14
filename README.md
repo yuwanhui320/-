@@ -96,7 +96,6 @@
   ### 1.2.2 连接动捕系统
  **①确保动捕系统主机连接机器狗的WIFI**
 - 名称：YCS-JYML-td9lsi  密码：12345678
-- 
 ==否则会ping连接不通，请一定注意==
 
 **②在动捕系统XINGYING APP中标定机器狗**
@@ -120,4 +119,5 @@
 在catkin_ws/src/Lite3_ROS/ros_dog_control下打开终端输入
 ```
 rosrun ros_dog_control circle
+
 ```
